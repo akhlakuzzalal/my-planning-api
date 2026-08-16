@@ -10,7 +10,7 @@ interface JwtPayload {
 }
 
 function extractRefreshToken(req: Request): string | null {
-  return req?.cookies?.refresh_token ?? null;
+  return req?.cookies?.refresh_token ?? req?.body?.refreshToken ?? null;
 }
 
 @Injectable()
