@@ -20,6 +20,8 @@ export default () => ({
     accessKeyId: process.env.S3_ACCESS_KEY_ID ?? 'minioadmin',
     secretAccessKey: process.env.S3_SECRET_ACCESS_KEY ?? 'minioadmin',
     forcePathStyle: (process.env.S3_FORCE_PATH_STYLE ?? 'true') === 'true',
+    // Folder inside the bucket, for a bucket shared with other apps (e.g. "planning")
+    keyPrefix: process.env.S3_KEY_PREFIX ?? '',
     publicBaseUrl: process.env.S3_PUBLIC_BASE_URL ?? 'http://localhost:9000/task-management',
   },
 });
